@@ -1,4 +1,4 @@
-# triall-ai
+# Triall
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-triall-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://triall.ai/
+Triall provides a multi-model AI verification platform that runs three frontier language models in parallel, lets them cross-examine each other's answers, and returns the answer that survives the scrutiny along with a verdict. The service offers free trial sessions, credit-based pay-as-you-go plans, and subscription options, and integrates with Claude, ChatGPT, OpenAI, and other tools. It emphasizes grounded responses, source citation, and external verification, aiming to deliver trustworthy AI answers for developers and end-users.
+
+**Areas:** AI · Verification · Multi-Model · DeveloperTools · Triall
+
+## Triall on APIs.io
+
+Everything profiled for Triall is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/triall-ai/](https://apis.io/providers/triall-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [Triall Admin API](https://apis.io/apis/triall-ai/triall-ai-admin-api/) — The Admin API from Triall — 20 operation(s) for admin.
+- [Triall Analyze Task API](https://apis.io/apis/triall-ai/triall-ai-analyze-task-api/) — The Analyze Task API from Triall — 1 operation(s) for analyze task.
+- [Triall Auth API](https://apis.io/apis/triall-ai/triall-ai-auth-api/) — The Auth API from Triall — 1 operation(s) for auth.
+- [Triall Best Models API](https://apis.io/apis/triall-ai/triall-ai-best-models-api/) — The Best Models API from Triall — 1 operation(s) for best models.
+- [Triall Config API](https://apis.io/apis/triall-ai/triall-ai-config-api/) — The Config API from Triall — 1 operation(s) for config.
+- [Triall Contact API](https://apis.io/apis/triall-ai/triall-ai-contact-api/) — The Contact API from Triall — 1 operation(s) for contact.
+- [Triall Credits API](https://apis.io/apis/triall-ai/triall-ai-credits-api/) — The Credits API from Triall — 1 operation(s) for credits.
+- [Triall Example Videos API](https://apis.io/apis/triall-ai/triall-ai-example-videos-api/) — The Example Videos API from Triall — 1 operation(s) for example videos.
+- [Triall Health API](https://apis.io/apis/triall-ai/triall-ai-health-api/) — The Health API from Triall — 1 operation(s) for health.
+- [Triall Keys API](https://apis.io/apis/triall-ai/triall-ai-keys-api/) — The Keys API from Triall — 2 operation(s) for keys.
+- [Triall Leaderboard API](https://apis.io/apis/triall-ai/triall-ai-leaderboard-api/) — The Leaderboard API from Triall — 1 operation(s) for leaderboard.
+- [Triall MCP API](https://apis.io/apis/triall-ai/triall-ai-mcp-api/) — The Mcp API from Triall — 1 operation(s) for mcp.
+- [Triall Models API](https://apis.io/apis/triall-ai/triall-ai-models-api/) — The Models API from Triall — 2 operation(s) for models.
+- [Triall OAuth API](https://apis.io/apis/triall-ai/triall-ai-oauth-api/) — The oauth API from Triall — 8 operation(s) for oauth.
+- [Triall Reasoning API](https://apis.io/apis/triall-ai/triall-ai-reasoning-api/) — The Reasoning API from Triall — 10 operation(s) for reasoning.
+- [Triall Run API](https://apis.io/apis/triall-ai/triall-ai-run-api/) — The Run API from Triall — 4 operation(s) for run.
+- [Triall Sessions API](https://apis.io/apis/triall-ai/triall-ai-sessions-api/) — The Sessions API from Triall — 3 operation(s) for sessions.
+- [Triall Stats API](https://apis.io/apis/triall-ai/triall-ai-stats-api/) — The Stats API from Triall — 1 operation(s) for stats.
+- [Triall Subscription API](https://apis.io/apis/triall-ai/triall-ai-subscription-api/) — The Subscription API from Triall — 3 operation(s) for subscription.
+- [Triall Usage API](https://apis.io/apis/triall-ai/triall-ai-usage-api/) — The Usage API from Triall — 2 operation(s) for usage.
+- [Triall Webhooks API](https://apis.io/apis/triall-ai/triall-ai-webhooks-api/) — The Webhooks API from Triall — 1 operation(s) for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Triall Agentic Access](https://apis.io/agentic-access/triall-ai/triall-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Body_submit_contact_api_contact_post](https://apis.io/schemas/triall-ai/triall-ai-body-submit-contact-api-contact-post/)
+- [ReasoningRequest](https://apis.io/schemas/triall-ai/triall-ai-reasoning-request/)
+- [RunRequest](https://apis.io/schemas/triall-ai/triall-ai-run-request/)
+- [SignupRequest](https://apis.io/schemas/triall-ai/triall-ai-signup-request/)
+- [TaskAnalysisResponse](https://apis.io/schemas/triall-ai/triall-ai-task-analysis-response/)
+- [UsageResponse](https://apis.io/schemas/triall-ai/triall-ai-usage-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Triall Ai Context](https://apis.io/jsonld/triall-ai/triall-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Triall API Rules](https://apis.io/rules/triall-ai/triall-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Triall Authentication](https://apis.io/security/triall-ai/triall-ai-authentication/)
+- [Triall Domain Security](https://apis.io/security/triall-ai/triall-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Triall Plans Pricing](https://apis.io/plans/triall-ai/triall-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://triall.ai/)
+- [Documentation](https://triall.ai/integrations)
+- [Pricing](https://triall.ai/pricing)
+- [Terms of service](https://triall.ai/terms)
+- [Privacy policy](https://triall.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 44.9** — developing · rubric 0.28.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 52.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 48.5 |
+
+**Agent readiness 53.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/triall-ai/](https://apis.io/providers/triall-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Triall: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/triall-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
